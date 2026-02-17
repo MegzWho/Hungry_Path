@@ -1,0 +1,80 @@
+name: hungry_path
+description: "GPS-based Restaurant Locator for Santa Maria, Bulacan - Flutter Edition"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^14.2.7
+
+  # Database
+  supabase_flutter: ^2.6.0
+
+  # Location
+  geolocator: ^12.0.0
+  permission_handler: ^11.3.1
+
+  # Maps
+  google_maps_flutter: ^2.6.1
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+  flutter_map_tile_caching: ^10.1.1
+
+  # Networking (for future API)
+  dio: ^5.6.0
+
+  # URL Launcher (for directions)
+  url_launcher: ^6.3.0
+
+  # Offline cache
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Connectivity for offline detection
+  connectivity_plus: ^6.0.5
+
+  # Intl for date/time formatting
+  intl: ^0.19.0
+
+  # Image caching
+  cached_network_image: ^3.3.1
+
+  # Sharing
+  share_plus: ^10.0.0
+  qr_flutter: ^4.1.0
+  device_info_plus: ^12.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^6.0.0
+  build_runner: ^2.4.12
+  riverpod_generator: ^2.4.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/env/
+    - assets/images/
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Variable.ttf
+        - asset: assets/fonts/Inter-Italic-Variable.ttf
+          style: italic
